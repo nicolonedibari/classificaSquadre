@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classifica squadre calcio</title>
+</head>
+<body>
+    <h2>Inserisci i dati delle due squadre</h2>
+
+    <form action="classifica.php" method="get">
+        <h3>Squadra 1</h3>
+        <label>Nome Squadra:</label>
+        <input type="text" name="squadra1" required>
+        <br><br>
+        <label>Partite vinte:</label>
+        <input type="number" name="vinte1" required>
+        <br><br>
+        <label>Partite pareggiate:</label>
+        <input type="number" name="pareggiate1" required>
+        <br><br>
+        <label>Partite perse:</label>
+        <input type="number" name="perse1" required>
+        <br><br>
+
+        <h3>Squadra 2</h3>
+        <label>Nome Squadra:</label>
+        <input type="text" name="squadra2" required>
+        <br><br>
+        <label>Partite vinte:</label>
+        <input type="number" name="vinte2" required>
+        <br><br>
+        <label>Partite pareggiate:</label>
+        <input type="number" name="pareggiate2" required>
+        <br><br>
+        <label>Partite perse:</label>
+        <input type="number" name="perse2" required>
+        <br><br>
+
+        <input type="submit" value="Mostra Classifica">
+    </form>
+</body>
+</html>
